@@ -31,8 +31,8 @@ const Nav = () => {
         <button
           className="navbar-toggler border--none"
           type="button"
-          data-toggle="collapse"
-          data-target="#navbarNavDropdown"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
           aria-controls="navbarNavDropdown"
           aria-expanded="false"
           aria-label="Toggle navigation"
@@ -55,9 +55,9 @@ const Nav = () => {
             <li className="nav-item dropdown">
               <Link
                 className={`nav-link py-3 px-3 px-lg-5 hover--list--nav   ${
-                          isAgentActive ? "active" : ""
-                        }`}
-                data-toggle="dropdown"
+                  isAgentActive ? "active" : ""
+                }`}
+                data-bs-toggle="dropdown"
                 aria-haspopup="true"
                 aria-expanded="false"
                 id="navbarDropdownMenuLink"
@@ -102,7 +102,7 @@ const Nav = () => {
                 className={`nav-link py-3 px-3 px-lg-5 hover--list--nav d-flex align-items-end ${
                   isServiceActive ? "active" : ""
                 }`}
-                data-toggle="dropdown"
+                data-bs-toggle="dropdown"
                 aria-haspopup="true"
                 aria-expanded="false"
                 id="navbarDropdownMenuLink"
@@ -158,7 +158,7 @@ const Nav = () => {
                 تماس با ما
               </Link>
             </li>
-             <li className="nav-item">
+            <li className="nav-item">
               <Link
                 className="nav-link py-3 px-3 px-lg-5 hover--list--nav"
                 to="/request"
